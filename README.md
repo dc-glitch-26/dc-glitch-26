@@ -9,7 +9,7 @@ I build small tools to test product ideas fast.
 ## 🚀 Featured Projects
 | Project | Problem it solves | Built with |
 |---|---|---|
-|Job Search Agent](link) | New Jobs — AI-Assisted Daily Job Search |Claude , Job-board connector, Markdown Log|
+|Job Search Agent]([link](https://github.com/dc-glitch-26/Job-search-agent)) | New Jobs — AI-Assisted Daily Job Search |Claude , Job-board connector, Markdown Log|
 | HSA Receipt organizer(link) | [AI Receipt Scanner for FSA/HSA Tracking] | Claude, Google Drive connector, Excel |
 
 ## 📫 Connect
