@@ -10,7 +10,7 @@ I build small tools to test product ideas fast.
 | Project | Problem it solves | Built with |
 |---|---|---|
 |Job Search Agent]([link](https://github.com/dc-glitch-26/Job-search-agent)) | New Jobs — AI-Assisted Daily Job Search |Claude , Job-board connector, Markdown Log|
-| HSA Receipt organizer(link) | [AI Receipt Scanner for FSA/HSA Tracking] | Claude, Google Drive connector, Excel |
+| HSA Receipt organizer([link](https://github.com/dc-glitch-26/Organize-Receipts)) | [AI Receipt Scanner for FSA/HSA Tracking] | Claude, Google Drive connector, Excel |
 
 ## 📫 Connect
 [LinkedIn](linkedin.com/in/dheeman-chatterji) · [Email](mailto:dheemanchatterji@gmail.com)
