@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, I'm Dheeman Chatterji 👋
+Product Manager with 20 years across immigration tech (Fragomen) and financial services (Goldman Sachs / Morgan Stanley / Capital One).
+I build small tools to test product ideas fast.
 
-<!--
-**dc-glitch-26/dc-glitch-26** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🧠 Skills
+**Product:** Roadmapping · Discovery · Agile/Scrum · Stakeholder mgmt · Metrics
+**Technical:** [Python] · [SQL] · [APIs] · [AI/LLM tools] · [Git]
 
-Here are some ideas to get you started:
+## 🚀 Featured Projects
+| Project | Problem it solves | Built with |
+|---|---|---|
+|Job Search Agent](link) | New Jobs — AI-Assisted Daily Job Search |Claude , Job-board connector, Markdown Log|
+| HSA Receipt organizer(link) | [AI Receipt Scanner for FSA/HSA Tracking] | Claude, Google Drive connector, Excel |
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📫 Connect
+[LinkedIn](linkedin.com/in/dheeman-chatterji) · [Email](mailto:dheemanchatterji@gmail.com)
